@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Delivery app",
+    "slug": "client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#46aa52"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#46aa52"
+      },
+      "package": "com.wickell22054.client"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "EXPO_OS": "android",
+      "eas": {
+        "projectId": "7b3a5268-1d99-4e83-928e-1d260dea0e0b"
+      }
+    }
+  }
+}
